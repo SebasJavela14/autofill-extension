@@ -1,0 +1,15 @@
+# OS / build junk
+.DS_Store
+*.zip
+node_modules/
+
+# Your real, private data — never commit these.
+# Copy profile.example.json -> profile.json and edit it locally.
+profile.json
+resume.pdf
+
+# Optional local Notion integration (removed from the public extension)
+notion-config.js
+
+# Personal build log — kept locally, not for the public repo
+plan.md
